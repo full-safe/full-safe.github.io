@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://full-safe.github.io/sitemap-index.xml
